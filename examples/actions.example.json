@@ -1,0 +1,36 @@
+[
+  {
+    "tool": "run_tests",
+    "arguments": {},
+    "reason": "先复现问题并获得失败栈"
+  },
+  {
+    "tool": "search_code",
+    "arguments": {"query": "discount", "pattern": "*.py"},
+    "reason": "定位折扣字段的定义和使用位置"
+  },
+  {
+    "tool": "read_file",
+    "arguments": {"path": "orders.py"},
+    "reason": "检查订单金额计算逻辑"
+  },
+  {
+    "tool": "replace_text",
+    "arguments": {
+      "path": "orders.py",
+      "old_text": "order['discount']",
+      "new_text": "order.get('discount', 0)"
+    },
+    "reason": "缺少折扣字段时使用0作为默认值"
+  },
+  {
+    "tool": "run_tests",
+    "arguments": {},
+    "reason": "验证修复并检查回归"
+  },
+  {
+    "tool": "finish",
+    "arguments": {"message": "测试通过，修复完成"},
+    "reason": "仅在测试通过后结束"
+  }
+]

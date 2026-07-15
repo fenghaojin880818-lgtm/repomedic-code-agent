@@ -1,0 +1,60 @@
+{
+  "total": 5,
+  "solved": 5,
+  "solve_rate": 1.0,
+  "average_steps": 5.0,
+  "unrelated_change_rate": 0.0,
+  "elapsed_seconds": 24.882,
+  "results": [
+    {
+      "case": "wrong_operator",
+      "success": true,
+      "steps": 5,
+      "changed_files": [
+        "calculator.py"
+      ],
+      "test_exit_code": 0,
+      "unrelated_changes": []
+    },
+    {
+      "case": "wrong_normalization",
+      "success": true,
+      "steps": 5,
+      "changed_files": [
+        "users.py"
+      ],
+      "test_exit_code": 0,
+      "unrelated_changes": []
+    },
+    {
+      "case": "discount_formula",
+      "success": true,
+      "steps": 5,
+      "changed_files": [
+        "pricing.py"
+      ],
+      "test_exit_code": 0,
+      "unrelated_changes": []
+    },
+    {
+      "case": "missing_default",
+      "success": true,
+      "steps": 5,
+      "changed_files": [
+        "orders.py"
+      ],
+      "test_exit_code": 0,
+      "unrelated_changes": []
+    },
+    {
+      "case": "boundary_clamp",
+      "success": true,
+      "steps": 5,
+      "changed_files": [
+        "metrics.py"
+      ],
+      "test_exit_code": 0,
+      "unrelated_changes": []
+    }
+  ]
+}
